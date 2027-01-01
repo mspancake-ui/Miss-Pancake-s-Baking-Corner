@@ -293,3 +293,23 @@ a, a *, summary { cursor: pointer !important; }
   .right-sidebar { display: block; }
   .bakes figure { flex-basis: 140px; }
 }
+
+
+/* ========== NEW BOW FRAME ========== */
+header, main {
+  border-style: solid;
+  border-color: transparent;
+  border-width: 84px;              /* space reserved for the frame */
+  border-image-source: url("bowframe.png");
+  border-image-slice: 104;         /* size of one bow corner */
+  border-image-width: 104px;       /* draws the bows at full size */
+  border-image-repeat: round;
+  background: var(--box-pink) border-box;
+}
+
+@media (max-width: 800px) {
+  header, main {
+    border-width: 40px;
+    border-image-width: 52px;
+  }
+}
