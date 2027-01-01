@@ -172,14 +172,10 @@ main .image {
 }
 
 .main-title {
-
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  margin: 0;
-  padding: 0 0 4px;
-  list-style: none;
+ padding: 4px 8px;
+  font-weight: bold;
+  background: var(--button);
+  border-radius: 999px;
 }
 
 /* ========== SIDEBAR ========== */
