@@ -171,6 +171,13 @@ main .image {
   border-radius: 20px;
 }
 
+.main-title {
+  padding: 
+  font-weight:
+  background: 
+  border-radius: 
+}
+
 /* ========== SIDEBAR ========== */
 .right-sidebar {
   grid-area: sidebar;
