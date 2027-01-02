@@ -320,3 +320,16 @@ header, main {
     border-image-width: 52px;
   }
 }
+
+/* ===== cuter font, smaller bubbles, and added more space for the headers ===== */
+:root { --heading-font: "Cherry Bomb One", cursive; }
+h1, h2, h3, .sidebar-title, .bakes figcaption { font-weight: 400; }
+
+.main-title { width: fit-content; max-width: 100%; margin: 40px auto 24px; padding: 4px 28px; text-align: center; }
+.main-title h1, .main-title h2 { margin: 0; }
+
+.layout, .two-columns, .bakes { gap: 24px; }
+main p { margin: 1.2em 0; }
+main blockquote { margin: 32px 0; }
+main hr { margin: 48px 0; }
+.sidebar-section { margin-bottom: 2.2em; }
